@@ -1,0 +1,51 @@
+vendor_id,vendor_name,vendor_type,onboarding_date,vendor_status,risk_tier,is_synthetic
+V001,Simulated Vendor 01,Office & Equipment,2025-07-17,Active,Medium,True
+V002,Simulated Vendor 02,Marketing,2025-04-26,Active,Medium,True
+V003,Simulated Vendor 03,Technology & SaaS,2025-08-22,Active,High,True
+V004,Simulated Vendor 04,Compliance & Legal,2025-06-22,Active,Low,True
+V005,Simulated Vendor 05,Marketing,2024-02-09,Active,Medium,True
+V006,Simulated Vendor 06,Compliance & Legal,2025-10-31,Active,High,True
+V007,Simulated Vendor 07,Marketing,2025-12-16,Active,Low,True
+V008,Simulated Vendor 08,Compliance & Legal,2023-08-09,Active,Low,True
+V009,Simulated Vendor 09,Technology & SaaS,2026-04-27,Active,High,True
+V010,Simulated Vendor 10,Travel,2024-10-16,Active,Medium,True
+V011,Simulated Vendor 11,Marketing,2024-12-25,Active,Medium,True
+V012,Simulated Vendor 12,Professional Services,2026-02-23,Active,Low,True
+V013,Simulated Vendor 13,Professional Services,2025-05-22,Active,Low,True
+V014,Simulated Vendor 14,Travel,2023-10-09,Active,High,True
+V015,Simulated Vendor 15,Technology & SaaS,2024-11-13,Active,Medium,True
+V016,Simulated Vendor 16,Marketing,2023-02-02,Active,High,True
+V017,Simulated Vendor 17,Compliance & Legal,2024-11-30,Active,Low,True
+V018,Simulated Vendor 18,Travel,2026-03-13,Active,Low,True
+V019,Simulated Vendor 19,Travel,2023-09-27,Active,Medium,True
+V020,Simulated Vendor 20,Office & Equipment,2022-03-23,Active,Low,True
+V021,Simulated Vendor 21,Facilities,2024-06-07,Active,High,True
+V022,Simulated Vendor 22,Travel,2022-01-11,Active,Medium,True
+V023,Simulated Vendor 23,Travel,2024-01-31,Active,Low,True
+V024,Simulated Vendor 24,Compliance & Legal,2025-12-09,Active,Medium,True
+V025,Simulated Vendor 25,Office & Equipment,2024-04-27,Active,Medium,True
+V026,Simulated Vendor 26,Professional Services,2022-12-05,Active,High,True
+V027,Simulated Vendor 27,Compliance & Legal,2026-04-10,Active,Medium,True
+V028,Simulated Vendor 28,Technology & SaaS,2025-11-13,Active,High,True
+V029,Simulated Vendor 29,Technology & SaaS,2026-01-20,Active,Medium,True
+V030,Simulated Vendor 30,Compliance & Legal,2022-07-12,Active,High,True
+V031,Simulated Vendor 31,Travel,2025-03-30,Active,Low,True
+V032,Simulated Vendor 32,Compliance & Legal,2024-04-15,Active,High,True
+V033,Simulated Vendor 33,Facilities,2025-05-27,Active,Low,True
+V034,Simulated Vendor 34,Facilities,2025-09-06,Active,High,True
+V035,Simulated Vendor 35,Facilities,2026-01-22,Active,High,True
+V036,Simulated Vendor 36,Travel,2022-03-06,Active,Low,True
+V037,Simulated Vendor 37,Office & Equipment,2022-12-08,Active,High,True
+V038,Simulated Vendor 38,Facilities,2022-02-09,Active,Low,True
+V039,Simulated Vendor 39,Marketing,2023-08-18,Active,Low,True
+V040,Simulated Vendor 40,Technology & SaaS,2022-10-07,Active,Low,True
+V041,Simulated Vendor 41,Technology & SaaS,2023-07-13,Active,Medium,True
+V042,Simulated Vendor 42,Compliance & Legal,2023-06-24,Active,Low,True
+V043,Simulated Vendor 43,Office & Equipment,2022-07-16,Active,Medium,True
+V044,Simulated Vendor 44,Professional Services,2023-08-18,Active,Medium,True
+V045,Simulated Vendor 45,Technology & SaaS,2025-11-03,Active,Medium,True
+V046,Simulated Vendor 46,Professional Services,2024-01-04,Active,Medium,True
+V047,Simulated Vendor 47,Office & Equipment,2024-07-31,Active,Low,True
+V048,Simulated Vendor 48,Travel,2023-04-19,Active,Medium,True
+V049,Simulated Vendor 49,Facilities,2023-10-22,Active,Low,True
+V050,Simulated Vendor 50,Professional Services,2022-07-17,Active,Medium,True

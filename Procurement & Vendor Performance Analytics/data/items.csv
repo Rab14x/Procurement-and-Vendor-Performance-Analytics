@@ -1,0 +1,21 @@
+item_id,item_name,item_category,unit_of_measure,is_synthetic
+I001,Cloud hosting subscription,Technology & SaaS,Seat,True
+I002,CRM subscription,Technology & SaaS,Month,True
+I003,Data analytics software,Technology & SaaS,License,True
+I004,Cybersecurity assessment,Professional Services,Month,True
+I005,Legal advisory,Compliance & Legal,Unit,True
+I006,Audit services,Compliance & Legal,Seat,True
+I007,Recruitment services,Professional Services,Month,True
+I008,Digital marketing campaign,Marketing,Project,True
+I009,Office rent,Facilities,Seat,True
+I010,Internet connectivity,Facilities,Seat,True
+I011,Laptop equipment,Office & Equipment,Unit,True
+I012,Employee travel,Travel,License,True
+I013,Training services,Professional Services,Project,True
+I014,Customer support software,Technology & SaaS,Month,True
+I015,Payment reconciliation service,Professional Services,Seat,True
+I016,Risk monitoring software,Technology & SaaS,Month,True
+I017,Design services,Professional Services,License,True
+I018,Office supplies,Office & Equipment,License,True
+I019,Cloud security services,Technology & SaaS,Unit,True
+I020,Compliance consulting,Compliance & Legal,Month,True

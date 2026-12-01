@@ -1,0 +1,501 @@
+quality_event_id,vendor_id,event_date,event_type,severity,resolution_status,vendor_name,vendor_type,risk_tier,is_unresolved
+QE00001,V050,2024-12-15,Delivery exception,Low,Open,Simulated Vendor 50,Professional Services,Medium,True
+QE00002,V020,2024-11-26,Invoice discrepancy,Low,Open,Simulated Vendor 20,Office & Equipment,Low,True
+QE00003,V022,2025-01-10,Quality concern,Medium,Open,Simulated Vendor 22,Travel,Medium,True
+QE00004,V029,2024-04-07,Delivery exception,Medium,Resolved,Simulated Vendor 29,Technology & SaaS,Medium,False
+QE00005,V041,2024-08-09,Service issue,Medium,Resolved,Simulated Vendor 41,Technology & SaaS,Medium,False
+QE00006,V049,2026-05-12,Quality concern,Medium,Resolved,Simulated Vendor 49,Facilities,Low,False
+QE00007,V032,2025-01-12,Quality concern,High,In Progress,Simulated Vendor 32,Compliance & Legal,High,True
+QE00008,V047,2024-01-24,Service issue,Low,In Progress,Simulated Vendor 47,Office & Equipment,Low,True
+QE00009,V006,2026-05-10,Documentation gap,Medium,Resolved,Simulated Vendor 06,Compliance & Legal,High,False
+QE00010,V017,2024-02-27,Documentation gap,High,In Progress,Simulated Vendor 17,Compliance & Legal,Low,True
+QE00011,V045,2025-06-02,Delivery exception,High,Resolved,Simulated Vendor 45,Technology & SaaS,Medium,False
+QE00012,V001,2026-04-13,Documentation gap,Low,Open,Simulated Vendor 01,Office & Equipment,Medium,True
+QE00013,V014,2026-10-03,Documentation gap,Low,Open,Simulated Vendor 14,Travel,High,True
+QE00014,V007,2025-02-16,Documentation gap,High,Open,Simulated Vendor 07,Marketing,Low,True
+QE00015,V001,2026-03-09,Documentation gap,High,In Progress,Simulated Vendor 01,Office & Equipment,Medium,True
+QE00016,V016,2025-02-15,Quality concern,High,Open,Simulated Vendor 16,Marketing,High,True
+QE00017,V044,2026-02-25,Documentation gap,Medium,Resolved,Simulated Vendor 44,Professional Services,Medium,False
+QE00018,V039,2025-06-01,Documentation gap,Medium,In Progress,Simulated Vendor 39,Marketing,Low,True
+QE00019,V036,2025-06-02,Delivery exception,Medium,In Progress,Simulated Vendor 36,Travel,Low,True
+QE00020,V040,2026-07-28,Service issue,Low,Resolved,Simulated Vendor 40,Technology & SaaS,Low,False
+QE00021,V015,2024-12-18,Invoice discrepancy,Medium,Resolved,Simulated Vendor 15,Technology & SaaS,Medium,False
+QE00022,V005,2024-03-28,Quality concern,Low,In Progress,Simulated Vendor 05,Marketing,Medium,True
+QE00023,V026,2026-06-04,Delivery exception,Medium,Resolved,Simulated Vendor 26,Professional Services,High,False
+QE00024,V020,2024-01-05,Documentation gap,Low,In Progress,Simulated Vendor 20,Office & Equipment,Low,True
+QE00025,V049,2024-10-03,Service issue,Low,In Progress,Simulated Vendor 49,Facilities,Low,True
+QE00026,V014,2026-01-04,Quality concern,High,Resolved,Simulated Vendor 14,Travel,High,False
+QE00027,V023,2025-04-03,Delivery exception,Medium,Open,Simulated Vendor 23,Travel,Low,True
+QE00028,V018,2025-05-15,Invoice discrepancy,High,Resolved,Simulated Vendor 18,Travel,Low,False
+QE00029,V037,2026-07-16,Documentation gap,Low,Open,Simulated Vendor 37,Office & Equipment,High,True
+QE00030,V045,2024-04-09,Service issue,Medium,In Progress,Simulated Vendor 45,Technology & SaaS,Medium,True
+QE00031,V012,2024-12-24,Invoice discrepancy,Medium,In Progress,Simulated Vendor 12,Professional Services,Low,True
+QE00032,V018,2024-07-24,Service issue,Medium,Open,Simulated Vendor 18,Travel,Low,True
+QE00033,V015,2024-09-23,Service issue,Low,In Progress,Simulated Vendor 15,Technology & SaaS,Medium,True
+QE00034,V028,2026-09-30,Service issue,Low,Resolved,Simulated Vendor 28,Technology & SaaS,High,False
+QE00035,V020,2026-10-24,Documentation gap,Low,Resolved,Simulated Vendor 20,Office & Equipment,Low,False
+QE00036,V050,2024-03-05,Documentation gap,Low,In Progress,Simulated Vendor 50,Professional Services,Medium,True
+QE00037,V010,2025-07-02,Delivery exception,High,Open,Simulated Vendor 10,Travel,Medium,True
+QE00038,V009,2026-09-19,Service issue,Medium,Open,Simulated Vendor 09,Technology & SaaS,High,True
+QE00039,V019,2024-12-03,Service issue,Low,In Progress,Simulated Vendor 19,Travel,Medium,True
+QE00040,V009,2024-12-18,Invoice discrepancy,Low,Resolved,Simulated Vendor 09,Technology & SaaS,High,False
+QE00041,V022,2025-11-11,Documentation gap,Medium,In Progress,Simulated Vendor 22,Travel,Medium,True
+QE00042,V022,2025-10-07,Documentation gap,Medium,Open,Simulated Vendor 22,Travel,Medium,True
+QE00043,V040,2025-01-03,Invoice discrepancy,High,Resolved,Simulated Vendor 40,Technology & SaaS,Low,False
+QE00044,V029,2024-06-19,Delivery exception,Low,Resolved,Simulated Vendor 29,Technology & SaaS,Medium,False
+QE00045,V017,2025-09-23,Documentation gap,Medium,In Progress,Simulated Vendor 17,Compliance & Legal,Low,True
+QE00046,V048,2025-03-15,Documentation gap,High,Open,Simulated Vendor 48,Travel,Medium,True
+QE00047,V025,2026-04-20,Documentation gap,High,Resolved,Simulated Vendor 25,Office & Equipment,Medium,False
+QE00048,V021,2025-05-19,Delivery exception,High,Open,Simulated Vendor 21,Facilities,High,True
+QE00049,V032,2025-06-01,Delivery exception,High,In Progress,Simulated Vendor 32,Compliance & Legal,High,True
+QE00050,V039,2024-06-13,Invoice discrepancy,Low,Open,Simulated Vendor 39,Marketing,Low,True
+QE00051,V017,2025-12-03,Invoice discrepancy,Medium,Resolved,Simulated Vendor 17,Compliance & Legal,Low,False
+QE00052,V047,2026-08-25,Quality concern,High,Resolved,Simulated Vendor 47,Office & Equipment,Low,False
+QE00053,V018,2026-02-02,Service issue,Low,In Progress,Simulated Vendor 18,Travel,Low,True
+QE00054,V015,2026-10-20,Invoice discrepancy,High,In Progress,Simulated Vendor 15,Technology & SaaS,Medium,True
+QE00055,V005,2025-06-26,Documentation gap,Low,In Progress,Simulated Vendor 05,Marketing,Medium,True
+QE00056,V043,2025-09-15,Invoice discrepancy,Low,Resolved,Simulated Vendor 43,Office & Equipment,Medium,False
+QE00057,V028,2024-12-13,Service issue,Low,Resolved,Simulated Vendor 28,Technology & SaaS,High,False
+QE00058,V027,2025-12-08,Documentation gap,High,Resolved,Simulated Vendor 27,Compliance & Legal,Medium,False
+QE00059,V038,2026-08-17,Service issue,Low,In Progress,Simulated Vendor 38,Facilities,Low,True
+QE00060,V026,2024-10-30,Delivery exception,Low,Resolved,Simulated Vendor 26,Professional Services,High,False
+QE00061,V013,2024-03-24,Quality concern,Medium,In Progress,Simulated Vendor 13,Professional Services,Low,True
+QE00062,V028,2026-06-09,Documentation gap,High,Resolved,Simulated Vendor 28,Technology & SaaS,High,False
+QE00063,V024,2025-06-13,Invoice discrepancy,High,In Progress,Simulated Vendor 24,Compliance & Legal,Medium,True
+QE00064,V006,2025-08-10,Invoice discrepancy,High,Open,Simulated Vendor 06,Compliance & Legal,High,True
+QE00065,V014,2026-07-25,Service issue,High,Open,Simulated Vendor 14,Travel,High,True
+QE00066,V045,2024-05-09,Quality concern,Medium,Resolved,Simulated Vendor 45,Technology & SaaS,Medium,False
+QE00067,V050,2025-02-07,Delivery exception,Low,Resolved,Simulated Vendor 50,Professional Services,Medium,False
+QE00068,V044,2025-06-06,Quality concern,Low,In Progress,Simulated Vendor 44,Professional Services,Medium,True
+QE00069,V015,2024-10-20,Delivery exception,Medium,Resolved,Simulated Vendor 15,Technology & SaaS,Medium,False
+QE00070,V006,2024-01-20,Delivery exception,Medium,In Progress,Simulated Vendor 06,Compliance & Legal,High,True
+QE00071,V019,2024-06-22,Service issue,Low,Open,Simulated Vendor 19,Travel,Medium,True
+QE00072,V004,2025-07-15,Delivery exception,Medium,Open,Simulated Vendor 04,Compliance & Legal,Low,True
+QE00073,V023,2025-05-29,Documentation gap,Low,In Progress,Simulated Vendor 23,Travel,Low,True
+QE00074,V017,2025-01-28,Documentation gap,Low,Open,Simulated Vendor 17,Compliance & Legal,Low,True
+QE00075,V023,2024-12-10,Delivery exception,Low,Open,Simulated Vendor 23,Travel,Low,True
+QE00076,V048,2024-07-27,Service issue,Medium,In Progress,Simulated Vendor 48,Travel,Medium,True
+QE00077,V031,2026-03-07,Service issue,Low,Open,Simulated Vendor 31,Travel,Low,True
+QE00078,V021,2025-03-30,Documentation gap,Low,Resolved,Simulated Vendor 21,Facilities,High,False
+QE00079,V032,2026-04-22,Invoice discrepancy,High,Open,Simulated Vendor 32,Compliance & Legal,High,True
+QE00080,V033,2024-12-23,Quality concern,Low,Resolved,Simulated Vendor 33,Facilities,Low,False
+QE00081,V005,2026-04-23,Delivery exception,Low,Open,Simulated Vendor 05,Marketing,Medium,True
+QE00082,V016,2024-08-15,Invoice discrepancy,Medium,Open,Simulated Vendor 16,Marketing,High,True
+QE00083,V035,2026-08-08,Delivery exception,Medium,Open,Simulated Vendor 35,Facilities,High,True
+QE00084,V045,2026-09-28,Delivery exception,Low,In Progress,Simulated Vendor 45,Technology & SaaS,Medium,True
+QE00085,V042,2024-10-30,Quality concern,Low,Open,Simulated Vendor 42,Compliance & Legal,Low,True
+QE00086,V017,2024-02-17,Delivery exception,Medium,Open,Simulated Vendor 17,Compliance & Legal,Low,True
+QE00087,V045,2025-11-14,Quality concern,High,Resolved,Simulated Vendor 45,Technology & SaaS,Medium,False
+QE00088,V005,2026-06-07,Quality concern,Low,Resolved,Simulated Vendor 05,Marketing,Medium,False
+QE00089,V014,2025-09-26,Quality concern,Medium,In Progress,Simulated Vendor 14,Travel,High,True
+QE00090,V008,2025-10-28,Quality concern,High,Open,Simulated Vendor 08,Compliance & Legal,Low,True
+QE00091,V011,2026-06-01,Quality concern,Medium,Resolved,Simulated Vendor 11,Marketing,Medium,False
+QE00092,V034,2024-09-11,Documentation gap,Low,In Progress,Simulated Vendor 34,Facilities,High,True
+QE00093,V028,2026-04-25,Documentation gap,High,Resolved,Simulated Vendor 28,Technology & SaaS,High,False
+QE00094,V049,2025-09-26,Quality concern,High,Resolved,Simulated Vendor 49,Facilities,Low,False
+QE00095,V020,2026-06-14,Delivery exception,Medium,In Progress,Simulated Vendor 20,Office & Equipment,Low,True
+QE00096,V008,2026-05-25,Quality concern,High,In Progress,Simulated Vendor 08,Compliance & Legal,Low,True
+QE00097,V016,2024-02-19,Quality concern,Medium,Open,Simulated Vendor 16,Marketing,High,True
+QE00098,V032,2026-05-06,Delivery exception,Medium,In Progress,Simulated Vendor 32,Compliance & Legal,High,True
+QE00099,V034,2025-04-27,Quality concern,Low,Resolved,Simulated Vendor 34,Facilities,High,False
+QE00100,V017,2025-04-19,Delivery exception,Medium,Resolved,Simulated Vendor 17,Compliance & Legal,Low,False
+QE00101,V018,2026-08-26,Delivery exception,High,In Progress,Simulated Vendor 18,Travel,Low,True
+QE00102,V040,2024-08-20,Delivery exception,Medium,In Progress,Simulated Vendor 40,Technology & SaaS,Low,True
+QE00103,V025,2025-09-04,Invoice discrepancy,Medium,In Progress,Simulated Vendor 25,Office & Equipment,Medium,True
+QE00104,V001,2026-05-18,Delivery exception,High,Open,Simulated Vendor 01,Office & Equipment,Medium,True
+QE00105,V007,2025-03-11,Quality concern,Medium,Open,Simulated Vendor 07,Marketing,Low,True
+QE00106,V015,2024-04-28,Delivery exception,High,In Progress,Simulated Vendor 15,Technology & SaaS,Medium,True
+QE00107,V002,2026-04-11,Quality concern,Low,In Progress,Simulated Vendor 02,Marketing,Medium,True
+QE00108,V044,2025-03-12,Documentation gap,Medium,In Progress,Simulated Vendor 44,Professional Services,Medium,True
+QE00109,V006,2024-09-18,Service issue,Medium,Open,Simulated Vendor 06,Compliance & Legal,High,True
+QE00110,V044,2024-05-02,Service issue,Low,Resolved,Simulated Vendor 44,Professional Services,Medium,False
+QE00111,V029,2025-07-02,Delivery exception,High,In Progress,Simulated Vendor 29,Technology & SaaS,Medium,True
+QE00112,V029,2025-10-27,Invoice discrepancy,Low,In Progress,Simulated Vendor 29,Technology & SaaS,Medium,True
+QE00113,V011,2025-12-03,Service issue,High,Open,Simulated Vendor 11,Marketing,Medium,True
+QE00114,V028,2024-06-26,Service issue,Medium,Open,Simulated Vendor 28,Technology & SaaS,High,True
+QE00115,V002,2025-07-16,Invoice discrepancy,Medium,Open,Simulated Vendor 02,Marketing,Medium,True
+QE00116,V030,2026-06-26,Quality concern,Low,In Progress,Simulated Vendor 30,Compliance & Legal,High,True
+QE00117,V030,2026-03-05,Quality concern,Low,In Progress,Simulated Vendor 30,Compliance & Legal,High,True
+QE00118,V048,2025-11-22,Delivery exception,Medium,Resolved,Simulated Vendor 48,Travel,Medium,False
+QE00119,V005,2025-12-03,Delivery exception,Medium,Resolved,Simulated Vendor 05,Marketing,Medium,False
+QE00120,V026,2024-09-16,Service issue,Low,In Progress,Simulated Vendor 26,Professional Services,High,True
+QE00121,V013,2024-01-08,Documentation gap,High,Open,Simulated Vendor 13,Professional Services,Low,True
+QE00122,V003,2024-07-04,Service issue,Medium,In Progress,Simulated Vendor 03,Technology & SaaS,High,True
+QE00123,V007,2025-08-27,Invoice discrepancy,High,In Progress,Simulated Vendor 07,Marketing,Low,True
+QE00124,V023,2025-10-21,Delivery exception,Medium,Open,Simulated Vendor 23,Travel,Low,True
+QE00125,V021,2024-07-26,Delivery exception,Low,Resolved,Simulated Vendor 21,Facilities,High,False
+QE00126,V022,2025-06-04,Invoice discrepancy,Medium,Open,Simulated Vendor 22,Travel,Medium,True
+QE00127,V026,2026-03-20,Quality concern,Low,In Progress,Simulated Vendor 26,Professional Services,High,True
+QE00128,V032,2025-10-28,Invoice discrepancy,High,Open,Simulated Vendor 32,Compliance & Legal,High,True
+QE00129,V006,2025-09-08,Service issue,Medium,Resolved,Simulated Vendor 06,Compliance & Legal,High,False
+QE00130,V029,2025-04-05,Invoice discrepancy,Medium,In Progress,Simulated Vendor 29,Technology & SaaS,Medium,True
+QE00131,V048,2025-03-18,Invoice discrepancy,Medium,Open,Simulated Vendor 48,Travel,Medium,True
+QE00132,V017,2025-07-28,Quality concern,Medium,Resolved,Simulated Vendor 17,Compliance & Legal,Low,False
+QE00133,V011,2026-04-25,Delivery exception,Medium,Resolved,Simulated Vendor 11,Marketing,Medium,False
+QE00134,V020,2024-11-21,Invoice discrepancy,High,Open,Simulated Vendor 20,Office & Equipment,Low,True
+QE00135,V005,2024-06-28,Invoice discrepancy,Low,In Progress,Simulated Vendor 05,Marketing,Medium,True
+QE00136,V025,2025-07-29,Quality concern,High,Resolved,Simulated Vendor 25,Office & Equipment,Medium,False
+QE00137,V001,2024-12-08,Invoice discrepancy,Low,Open,Simulated Vendor 01,Office & Equipment,Medium,True
+QE00138,V036,2024-03-27,Documentation gap,High,Resolved,Simulated Vendor 36,Travel,Low,False
+QE00139,V011,2025-01-10,Service issue,High,Resolved,Simulated Vendor 11,Marketing,Medium,False
+QE00140,V027,2025-03-12,Delivery exception,Medium,In Progress,Simulated Vendor 27,Compliance & Legal,Medium,True
+QE00141,V005,2025-07-11,Delivery exception,High,In Progress,Simulated Vendor 05,Marketing,Medium,True
+QE00142,V009,2026-03-20,Invoice discrepancy,Medium,In Progress,Simulated Vendor 09,Technology & SaaS,High,True
+QE00143,V004,2024-01-24,Service issue,High,Open,Simulated Vendor 04,Compliance & Legal,Low,True
+QE00144,V046,2025-10-28,Quality concern,Medium,In Progress,Simulated Vendor 46,Professional Services,Medium,True
+QE00145,V020,2024-03-09,Service issue,Low,Open,Simulated Vendor 20,Office & Equipment,Low,True
+QE00146,V050,2026-02-06,Invoice discrepancy,High,Open,Simulated Vendor 50,Professional Services,Medium,True
+QE00147,V037,2025-04-17,Documentation gap,Medium,Resolved,Simulated Vendor 37,Office & Equipment,High,False
+QE00148,V035,2025-10-18,Service issue,High,In Progress,Simulated Vendor 35,Facilities,High,True
+QE00149,V001,2026-06-22,Quality concern,High,Open,Simulated Vendor 01,Office & Equipment,Medium,True
+QE00150,V025,2026-07-02,Service issue,Medium,In Progress,Simulated Vendor 25,Office & Equipment,Medium,True
+QE00151,V001,2024-02-03,Service issue,Low,Resolved,Simulated Vendor 01,Office & Equipment,Medium,False
+QE00152,V022,2024-08-14,Delivery exception,Low,In Progress,Simulated Vendor 22,Travel,Medium,True
+QE00153,V018,2024-02-26,Invoice discrepancy,High,In Progress,Simulated Vendor 18,Travel,Low,True
+QE00154,V028,2026-02-14,Documentation gap,Low,Open,Simulated Vendor 28,Technology & SaaS,High,True
+QE00155,V024,2024-06-02,Documentation gap,Low,Open,Simulated Vendor 24,Compliance & Legal,Medium,True
+QE00156,V032,2024-11-14,Quality concern,High,In Progress,Simulated Vendor 32,Compliance & Legal,High,True
+QE00157,V022,2024-02-15,Documentation gap,High,Open,Simulated Vendor 22,Travel,Medium,True
+QE00158,V047,2025-11-14,Service issue,Low,In Progress,Simulated Vendor 47,Office & Equipment,Low,True
+QE00159,V001,2025-05-12,Delivery exception,Medium,Resolved,Simulated Vendor 01,Office & Equipment,Medium,False
+QE00160,V016,2026-03-22,Invoice discrepancy,Low,In Progress,Simulated Vendor 16,Marketing,High,True
+QE00161,V019,2024-01-11,Invoice discrepancy,High,Open,Simulated Vendor 19,Travel,Medium,True
+QE00162,V028,2026-06-30,Documentation gap,Low,Open,Simulated Vendor 28,Technology & SaaS,High,True
+QE00163,V026,2024-05-09,Service issue,High,Resolved,Simulated Vendor 26,Professional Services,High,False
+QE00164,V024,2025-12-08,Service issue,Low,Open,Simulated Vendor 24,Compliance & Legal,Medium,True
+QE00165,V018,2026-09-06,Quality concern,Low,Resolved,Simulated Vendor 18,Travel,Low,False
+QE00166,V024,2024-10-04,Service issue,Low,Resolved,Simulated Vendor 24,Compliance & Legal,Medium,False
+QE00167,V044,2025-03-22,Delivery exception,Medium,In Progress,Simulated Vendor 44,Professional Services,Medium,True
+QE00168,V038,2026-03-21,Delivery exception,Medium,Open,Simulated Vendor 38,Facilities,Low,True
+QE00169,V003,2026-01-13,Invoice discrepancy,Low,In Progress,Simulated Vendor 03,Technology & SaaS,High,True
+QE00170,V004,2026-02-14,Service issue,Medium,Open,Simulated Vendor 04,Compliance & Legal,Low,True
+QE00171,V025,2025-07-07,Delivery exception,Medium,Open,Simulated Vendor 25,Office & Equipment,Medium,True
+QE00172,V032,2025-06-25,Delivery exception,Low,Open,Simulated Vendor 32,Compliance & Legal,High,True
+QE00173,V009,2025-08-16,Documentation gap,High,Resolved,Simulated Vendor 09,Technology & SaaS,High,False
+QE00174,V036,2025-09-20,Service issue,Low,Resolved,Simulated Vendor 36,Travel,Low,False
+QE00175,V023,2024-11-09,Delivery exception,Low,In Progress,Simulated Vendor 23,Travel,Low,True
+QE00176,V042,2024-08-27,Quality concern,Medium,Open,Simulated Vendor 42,Compliance & Legal,Low,True
+QE00177,V043,2026-03-17,Invoice discrepancy,Medium,In Progress,Simulated Vendor 43,Office & Equipment,Medium,True
+QE00178,V047,2026-08-21,Service issue,Medium,Open,Simulated Vendor 47,Office & Equipment,Low,True
+QE00179,V045,2025-04-19,Delivery exception,Medium,In Progress,Simulated Vendor 45,Technology & SaaS,Medium,True
+QE00180,V015,2024-12-23,Invoice discrepancy,High,Resolved,Simulated Vendor 15,Technology & SaaS,Medium,False
+QE00181,V048,2026-10-11,Service issue,Low,In Progress,Simulated Vendor 48,Travel,Medium,True
+QE00182,V032,2025-05-15,Invoice discrepancy,Low,Resolved,Simulated Vendor 32,Compliance & Legal,High,False
+QE00183,V033,2026-03-23,Service issue,Medium,In Progress,Simulated Vendor 33,Facilities,Low,True
+QE00184,V042,2025-07-25,Service issue,High,Open,Simulated Vendor 42,Compliance & Legal,Low,True
+QE00185,V041,2025-01-09,Service issue,Medium,Resolved,Simulated Vendor 41,Technology & SaaS,Medium,False
+QE00186,V030,2024-06-19,Service issue,Low,In Progress,Simulated Vendor 30,Compliance & Legal,High,True
+QE00187,V007,2024-08-08,Invoice discrepancy,High,In Progress,Simulated Vendor 07,Marketing,Low,True
+QE00188,V026,2025-09-30,Delivery exception,High,Open,Simulated Vendor 26,Professional Services,High,True
+QE00189,V040,2025-12-24,Delivery exception,Medium,Resolved,Simulated Vendor 40,Technology & SaaS,Low,False
+QE00190,V001,2024-06-05,Invoice discrepancy,Medium,Resolved,Simulated Vendor 01,Office & Equipment,Medium,False
+QE00191,V014,2026-05-22,Delivery exception,High,In Progress,Simulated Vendor 14,Travel,High,True
+QE00192,V041,2025-02-21,Documentation gap,Medium,In Progress,Simulated Vendor 41,Technology & SaaS,Medium,True
+QE00193,V025,2024-01-17,Documentation gap,Low,In Progress,Simulated Vendor 25,Office & Equipment,Medium,True
+QE00194,V005,2024-07-12,Invoice discrepancy,High,Resolved,Simulated Vendor 05,Marketing,Medium,False
+QE00195,V041,2026-06-19,Delivery exception,Medium,In Progress,Simulated Vendor 41,Technology & SaaS,Medium,True
+QE00196,V042,2026-01-17,Service issue,Medium,In Progress,Simulated Vendor 42,Compliance & Legal,Low,True
+QE00197,V005,2025-06-26,Service issue,Medium,Open,Simulated Vendor 05,Marketing,Medium,True
+QE00198,V038,2026-05-16,Invoice discrepancy,Low,Open,Simulated Vendor 38,Facilities,Low,True
+QE00199,V002,2024-08-07,Documentation gap,Low,Open,Simulated Vendor 02,Marketing,Medium,True
+QE00200,V047,2026-09-10,Invoice discrepancy,Low,Open,Simulated Vendor 47,Office & Equipment,Low,True
+QE00201,V041,2025-04-12,Delivery exception,Medium,In Progress,Simulated Vendor 41,Technology & SaaS,Medium,True
+QE00202,V029,2026-04-26,Delivery exception,High,Open,Simulated Vendor 29,Technology & SaaS,Medium,True
+QE00203,V027,2025-12-06,Invoice discrepancy,Low,Resolved,Simulated Vendor 27,Compliance & Legal,Medium,False
+QE00204,V003,2026-02-05,Quality concern,Medium,Resolved,Simulated Vendor 03,Technology & SaaS,High,False
+QE00205,V014,2026-09-01,Delivery exception,High,In Progress,Simulated Vendor 14,Travel,High,True
+QE00206,V009,2024-04-18,Quality concern,High,Resolved,Simulated Vendor 09,Technology & SaaS,High,False
+QE00207,V047,2024-11-29,Quality concern,High,In Progress,Simulated Vendor 47,Office & Equipment,Low,True
+QE00208,V031,2025-03-01,Invoice discrepancy,Medium,Resolved,Simulated Vendor 31,Travel,Low,False
+QE00209,V034,2025-09-12,Documentation gap,Medium,Open,Simulated Vendor 34,Facilities,High,True
+QE00210,V021,2025-02-25,Service issue,Medium,In Progress,Simulated Vendor 21,Facilities,High,True
+QE00211,V008,2024-04-22,Delivery exception,High,Open,Simulated Vendor 08,Compliance & Legal,Low,True
+QE00212,V006,2025-04-16,Quality concern,High,Resolved,Simulated Vendor 06,Compliance & Legal,High,False
+QE00213,V029,2025-07-02,Invoice discrepancy,Low,In Progress,Simulated Vendor 29,Technology & SaaS,Medium,True
+QE00214,V036,2024-10-05,Delivery exception,High,In Progress,Simulated Vendor 36,Travel,Low,True
+QE00215,V043,2025-10-14,Delivery exception,High,Open,Simulated Vendor 43,Office & Equipment,Medium,True
+QE00216,V039,2024-11-15,Service issue,High,Open,Simulated Vendor 39,Marketing,Low,True
+QE00217,V018,2024-11-17,Service issue,Low,In Progress,Simulated Vendor 18,Travel,Low,True
+QE00218,V003,2024-07-07,Invoice discrepancy,Medium,Open,Simulated Vendor 03,Technology & SaaS,High,True
+QE00219,V043,2025-07-02,Quality concern,Low,Open,Simulated Vendor 43,Office & Equipment,Medium,True
+QE00220,V028,2026-08-25,Documentation gap,Low,In Progress,Simulated Vendor 28,Technology & SaaS,High,True
+QE00221,V028,2025-05-02,Service issue,Low,Open,Simulated Vendor 28,Technology & SaaS,High,True
+QE00222,V020,2026-02-09,Service issue,Medium,In Progress,Simulated Vendor 20,Office & Equipment,Low,True
+QE00223,V049,2026-06-30,Quality concern,Low,In Progress,Simulated Vendor 49,Facilities,Low,True
+QE00224,V024,2025-10-19,Service issue,High,Resolved,Simulated Vendor 24,Compliance & Legal,Medium,False
+QE00225,V025,2025-11-19,Delivery exception,High,In Progress,Simulated Vendor 25,Office & Equipment,Medium,True
+QE00226,V049,2024-10-18,Quality concern,High,Resolved,Simulated Vendor 49,Facilities,Low,False
+QE00227,V033,2024-02-19,Quality concern,Low,Open,Simulated Vendor 33,Facilities,Low,True
+QE00228,V015,2026-08-13,Service issue,High,In Progress,Simulated Vendor 15,Technology & SaaS,Medium,True
+QE00229,V013,2026-04-28,Documentation gap,Medium,In Progress,Simulated Vendor 13,Professional Services,Low,True
+QE00230,V039,2024-06-25,Service issue,Medium,In Progress,Simulated Vendor 39,Marketing,Low,True
+QE00231,V026,2024-03-13,Delivery exception,Medium,In Progress,Simulated Vendor 26,Professional Services,High,True
+QE00232,V019,2024-12-08,Delivery exception,Medium,Open,Simulated Vendor 19,Travel,Medium,True
+QE00233,V026,2026-10-24,Invoice discrepancy,High,Open,Simulated Vendor 26,Professional Services,High,True
+QE00234,V012,2026-08-14,Documentation gap,Low,In Progress,Simulated Vendor 12,Professional Services,Low,True
+QE00235,V038,2024-02-05,Invoice discrepancy,Low,In Progress,Simulated Vendor 38,Facilities,Low,True
+QE00236,V028,2025-10-19,Quality concern,Low,Open,Simulated Vendor 28,Technology & SaaS,High,True
+QE00237,V023,2026-04-08,Documentation gap,Medium,Resolved,Simulated Vendor 23,Travel,Low,False
+QE00238,V001,2024-10-24,Documentation gap,Low,Resolved,Simulated Vendor 01,Office & Equipment,Medium,False
+QE00239,V039,2025-03-25,Invoice discrepancy,Medium,Open,Simulated Vendor 39,Marketing,Low,True
+QE00240,V016,2025-06-22,Service issue,High,Open,Simulated Vendor 16,Marketing,High,True
+QE00241,V033,2026-06-28,Documentation gap,Low,Open,Simulated Vendor 33,Facilities,Low,True
+QE00242,V035,2026-08-30,Quality concern,High,Open,Simulated Vendor 35,Facilities,High,True
+QE00243,V044,2026-02-05,Invoice discrepancy,High,Open,Simulated Vendor 44,Professional Services,Medium,True
+QE00244,V024,2025-03-11,Service issue,Low,Open,Simulated Vendor 24,Compliance & Legal,Medium,True
+QE00245,V002,2024-04-02,Delivery exception,Medium,Open,Simulated Vendor 02,Marketing,Medium,True
+QE00246,V009,2024-03-06,Quality concern,Medium,Open,Simulated Vendor 09,Technology & SaaS,High,True
+QE00247,V021,2025-07-27,Delivery exception,Low,In Progress,Simulated Vendor 21,Facilities,High,True
+QE00248,V020,2025-03-24,Invoice discrepancy,High,Open,Simulated Vendor 20,Office & Equipment,Low,True
+QE00249,V004,2024-09-21,Service issue,Low,Open,Simulated Vendor 04,Compliance & Legal,Low,True
+QE00250,V019,2025-08-09,Invoice discrepancy,High,Open,Simulated Vendor 19,Travel,Medium,True
+QE00251,V044,2024-09-27,Delivery exception,High,Resolved,Simulated Vendor 44,Professional Services,Medium,False
+QE00252,V028,2025-06-15,Documentation gap,Low,In Progress,Simulated Vendor 28,Technology & SaaS,High,True
+QE00253,V003,2024-03-24,Delivery exception,Medium,Open,Simulated Vendor 03,Technology & SaaS,High,True
+QE00254,V025,2025-04-01,Quality concern,High,Open,Simulated Vendor 25,Office & Equipment,Medium,True
+QE00255,V018,2025-08-24,Quality concern,High,Resolved,Simulated Vendor 18,Travel,Low,False
+QE00256,V041,2024-02-21,Delivery exception,High,Resolved,Simulated Vendor 41,Technology & SaaS,Medium,False
+QE00257,V015,2026-03-21,Delivery exception,Medium,Resolved,Simulated Vendor 15,Technology & SaaS,Medium,False
+QE00258,V045,2025-08-24,Delivery exception,High,Resolved,Simulated Vendor 45,Technology & SaaS,Medium,False
+QE00259,V008,2024-02-19,Quality concern,High,Open,Simulated Vendor 08,Compliance & Legal,Low,True
+QE00260,V028,2025-04-02,Invoice discrepancy,Low,In Progress,Simulated Vendor 28,Technology & SaaS,High,True
+QE00261,V037,2025-12-26,Service issue,Medium,Resolved,Simulated Vendor 37,Office & Equipment,High,False
+QE00262,V006,2024-10-09,Documentation gap,High,In Progress,Simulated Vendor 06,Compliance & Legal,High,True
+QE00263,V012,2024-07-01,Invoice discrepancy,Medium,In Progress,Simulated Vendor 12,Professional Services,Low,True
+QE00264,V034,2026-03-27,Service issue,High,In Progress,Simulated Vendor 34,Facilities,High,True
+QE00265,V037,2025-10-20,Delivery exception,Low,In Progress,Simulated Vendor 37,Office & Equipment,High,True
+QE00266,V007,2026-05-10,Documentation gap,Medium,In Progress,Simulated Vendor 07,Marketing,Low,True
+QE00267,V018,2026-07-25,Invoice discrepancy,High,Resolved,Simulated Vendor 18,Travel,Low,False
+QE00268,V037,2026-05-29,Delivery exception,Low,In Progress,Simulated Vendor 37,Office & Equipment,High,True
+QE00269,V048,2026-05-27,Quality concern,Low,Open,Simulated Vendor 48,Travel,Medium,True
+QE00270,V038,2026-01-02,Documentation gap,High,In Progress,Simulated Vendor 38,Facilities,Low,True
+QE00271,V009,2026-04-02,Documentation gap,Medium,In Progress,Simulated Vendor 09,Technology & SaaS,High,True
+QE00272,V026,2024-02-26,Service issue,High,Open,Simulated Vendor 26,Professional Services,High,True
+QE00273,V018,2024-11-30,Quality concern,High,Resolved,Simulated Vendor 18,Travel,Low,False
+QE00274,V022,2025-05-04,Delivery exception,High,Resolved,Simulated Vendor 22,Travel,Medium,False
+QE00275,V008,2024-10-08,Documentation gap,High,Resolved,Simulated Vendor 08,Compliance & Legal,Low,False
+QE00276,V043,2024-07-01,Delivery exception,Medium,In Progress,Simulated Vendor 43,Office & Equipment,Medium,True
+QE00277,V040,2025-12-28,Delivery exception,Low,Open,Simulated Vendor 40,Technology & SaaS,Low,True
+QE00278,V010,2026-05-09,Quality concern,Low,Open,Simulated Vendor 10,Travel,Medium,True
+QE00279,V033,2026-01-12,Delivery exception,Medium,Open,Simulated Vendor 33,Facilities,Low,True
+QE00280,V032,2024-03-03,Invoice discrepancy,High,Resolved,Simulated Vendor 32,Compliance & Legal,High,False
+QE00281,V044,2025-04-27,Delivery exception,Low,In Progress,Simulated Vendor 44,Professional Services,Medium,True
+QE00282,V026,2024-11-26,Delivery exception,High,In Progress,Simulated Vendor 26,Professional Services,High,True
+QE00283,V023,2026-05-14,Service issue,Medium,In Progress,Simulated Vendor 23,Travel,Low,True
+QE00284,V010,2024-09-19,Quality concern,High,Resolved,Simulated Vendor 10,Travel,Medium,False
+QE00285,V036,2025-05-23,Delivery exception,Medium,Open,Simulated Vendor 36,Travel,Low,True
+QE00286,V020,2025-08-23,Delivery exception,High,Resolved,Simulated Vendor 20,Office & Equipment,Low,False
+QE00287,V023,2025-08-08,Documentation gap,Medium,Resolved,Simulated Vendor 23,Travel,Low,False
+QE00288,V014,2024-07-02,Service issue,Low,In Progress,Simulated Vendor 14,Travel,High,True
+QE00289,V033,2026-08-18,Delivery exception,Medium,Open,Simulated Vendor 33,Facilities,Low,True
+QE00290,V029,2025-09-22,Invoice discrepancy,High,Resolved,Simulated Vendor 29,Technology & SaaS,Medium,False
+QE00291,V013,2025-12-13,Delivery exception,High,In Progress,Simulated Vendor 13,Professional Services,Low,True
+QE00292,V027,2025-11-25,Invoice discrepancy,Low,In Progress,Simulated Vendor 27,Compliance & Legal,Medium,True
+QE00293,V020,2026-09-20,Quality concern,Low,In Progress,Simulated Vendor 20,Office & Equipment,Low,True
+QE00294,V018,2026-09-20,Documentation gap,Medium,Resolved,Simulated Vendor 18,Travel,Low,False
+QE00295,V020,2024-04-15,Quality concern,Medium,Resolved,Simulated Vendor 20,Office & Equipment,Low,False
+QE00296,V020,2025-02-27,Invoice discrepancy,Medium,Open,Simulated Vendor 20,Office & Equipment,Low,True
+QE00297,V013,2024-07-08,Documentation gap,Low,In Progress,Simulated Vendor 13,Professional Services,Low,True
+QE00298,V047,2025-06-16,Delivery exception,High,Open,Simulated Vendor 47,Office & Equipment,Low,True
+QE00299,V005,2024-09-24,Invoice discrepancy,Medium,In Progress,Simulated Vendor 05,Marketing,Medium,True
+QE00300,V006,2026-09-16,Documentation gap,Medium,Resolved,Simulated Vendor 06,Compliance & Legal,High,False
+QE00301,V025,2026-03-18,Delivery exception,Medium,In Progress,Simulated Vendor 25,Office & Equipment,Medium,True
+QE00302,V017,2026-04-25,Quality concern,Low,Open,Simulated Vendor 17,Compliance & Legal,Low,True
+QE00303,V009,2024-09-18,Service issue,Medium,In Progress,Simulated Vendor 09,Technology & SaaS,High,True
+QE00304,V048,2024-07-18,Delivery exception,High,Open,Simulated Vendor 48,Travel,Medium,True
+QE00305,V026,2025-12-24,Quality concern,Medium,Resolved,Simulated Vendor 26,Professional Services,High,False
+QE00306,V004,2026-02-17,Documentation gap,High,Resolved,Simulated Vendor 04,Compliance & Legal,Low,False
+QE00307,V027,2024-07-08,Documentation gap,High,Resolved,Simulated Vendor 27,Compliance & Legal,Medium,False
+QE00308,V004,2025-07-04,Quality concern,Medium,In Progress,Simulated Vendor 04,Compliance & Legal,Low,True
+QE00309,V018,2024-07-24,Service issue,Medium,Open,Simulated Vendor 18,Travel,Low,True
+QE00310,V032,2026-04-04,Service issue,Low,Open,Simulated Vendor 32,Compliance & Legal,High,True
+QE00311,V003,2024-08-14,Service issue,High,In Progress,Simulated Vendor 03,Technology & SaaS,High,True
+QE00312,V041,2024-01-15,Quality concern,Medium,Open,Simulated Vendor 41,Technology & SaaS,Medium,True
+QE00313,V019,2024-12-30,Invoice discrepancy,High,In Progress,Simulated Vendor 19,Travel,Medium,True
+QE00314,V011,2024-06-22,Delivery exception,High,Open,Simulated Vendor 11,Marketing,Medium,True
+QE00315,V026,2024-11-27,Documentation gap,Medium,Open,Simulated Vendor 26,Professional Services,High,True
+QE00316,V041,2025-02-01,Documentation gap,High,Open,Simulated Vendor 41,Technology & SaaS,Medium,True
+QE00317,V020,2026-03-05,Documentation gap,Medium,In Progress,Simulated Vendor 20,Office & Equipment,Low,True
+QE00318,V025,2025-12-05,Documentation gap,Low,In Progress,Simulated Vendor 25,Office & Equipment,Medium,True
+QE00319,V006,2026-08-20,Invoice discrepancy,High,Resolved,Simulated Vendor 06,Compliance & Legal,High,False
+QE00320,V028,2025-02-03,Documentation gap,Medium,Open,Simulated Vendor 28,Technology & SaaS,High,True
+QE00321,V025,2026-10-19,Delivery exception,Medium,In Progress,Simulated Vendor 25,Office & Equipment,Medium,True
+QE00322,V027,2026-10-10,Delivery exception,High,Open,Simulated Vendor 27,Compliance & Legal,Medium,True
+QE00323,V040,2026-04-21,Service issue,Low,In Progress,Simulated Vendor 40,Technology & SaaS,Low,True
+QE00324,V016,2025-04-26,Delivery exception,Medium,In Progress,Simulated Vendor 16,Marketing,High,True
+QE00325,V020,2026-05-30,Service issue,High,Open,Simulated Vendor 20,Office & Equipment,Low,True
+QE00326,V004,2025-11-01,Quality concern,Low,Open,Simulated Vendor 04,Compliance & Legal,Low,True
+QE00327,V046,2026-04-17,Delivery exception,Low,In Progress,Simulated Vendor 46,Professional Services,Medium,True
+QE00328,V008,2025-02-25,Delivery exception,Medium,Resolved,Simulated Vendor 08,Compliance & Legal,Low,False
+QE00329,V032,2025-11-12,Quality concern,Medium,Resolved,Simulated Vendor 32,Compliance & Legal,High,False
+QE00330,V050,2025-06-26,Delivery exception,Medium,In Progress,Simulated Vendor 50,Professional Services,Medium,True
+QE00331,V004,2025-05-26,Invoice discrepancy,Medium,Resolved,Simulated Vendor 04,Compliance & Legal,Low,False
+QE00332,V007,2026-06-30,Quality concern,High,Open,Simulated Vendor 07,Marketing,Low,True
+QE00333,V035,2024-01-27,Service issue,Medium,Resolved,Simulated Vendor 35,Facilities,High,False
+QE00334,V012,2026-09-06,Invoice discrepancy,Medium,Resolved,Simulated Vendor 12,Professional Services,Low,False
+QE00335,V047,2024-11-27,Delivery exception,Medium,Open,Simulated Vendor 47,Office & Equipment,Low,True
+QE00336,V008,2024-05-25,Delivery exception,High,In Progress,Simulated Vendor 08,Compliance & Legal,Low,True
+QE00337,V010,2025-07-24,Documentation gap,High,Resolved,Simulated Vendor 10,Travel,Medium,False
+QE00338,V037,2024-02-18,Invoice discrepancy,Low,Open,Simulated Vendor 37,Office & Equipment,High,True
+QE00339,V028,2025-12-25,Service issue,High,Open,Simulated Vendor 28,Technology & SaaS,High,True
+QE00340,V016,2026-08-04,Quality concern,Medium,In Progress,Simulated Vendor 16,Marketing,High,True
+QE00341,V005,2024-07-17,Invoice discrepancy,Low,Resolved,Simulated Vendor 05,Marketing,Medium,False
+QE00342,V037,2025-10-22,Service issue,Low,Open,Simulated Vendor 37,Office & Equipment,High,True
+QE00343,V048,2025-02-17,Documentation gap,Low,In Progress,Simulated Vendor 48,Travel,Medium,True
+QE00344,V038,2024-03-31,Delivery exception,High,In Progress,Simulated Vendor 38,Facilities,Low,True
+QE00345,V042,2026-10-06,Delivery exception,Medium,Resolved,Simulated Vendor 42,Compliance & Legal,Low,False
+QE00346,V021,2025-08-11,Quality concern,Low,Open,Simulated Vendor 21,Facilities,High,True
+QE00347,V027,2025-09-23,Quality concern,Low,In Progress,Simulated Vendor 27,Compliance & Legal,Medium,True
+QE00348,V010,2024-10-26,Documentation gap,Medium,In Progress,Simulated Vendor 10,Travel,Medium,True
+QE00349,V001,2024-02-05,Invoice discrepancy,Medium,Resolved,Simulated Vendor 01,Office & Equipment,Medium,False
+QE00350,V009,2024-01-31,Quality concern,High,In Progress,Simulated Vendor 09,Technology & SaaS,High,True
+QE00351,V026,2024-03-20,Quality concern,Medium,In Progress,Simulated Vendor 26,Professional Services,High,True
+QE00352,V030,2026-09-21,Quality concern,Medium,Open,Simulated Vendor 30,Compliance & Legal,High,True
+QE00353,V050,2025-04-12,Documentation gap,High,In Progress,Simulated Vendor 50,Professional Services,Medium,True
+QE00354,V049,2024-07-24,Delivery exception,Medium,In Progress,Simulated Vendor 49,Facilities,Low,True
+QE00355,V028,2026-06-02,Documentation gap,Medium,Open,Simulated Vendor 28,Technology & SaaS,High,True
+QE00356,V029,2026-07-10,Documentation gap,Low,Resolved,Simulated Vendor 29,Technology & SaaS,Medium,False
+QE00357,V027,2025-08-08,Invoice discrepancy,Low,Open,Simulated Vendor 27,Compliance & Legal,Medium,True
+QE00358,V045,2024-04-19,Invoice discrepancy,Low,Open,Simulated Vendor 45,Technology & SaaS,Medium,True
+QE00359,V009,2025-09-11,Delivery exception,Medium,Resolved,Simulated Vendor 09,Technology & SaaS,High,False
+QE00360,V032,2024-07-05,Quality concern,High,Open,Simulated Vendor 32,Compliance & Legal,High,True
+QE00361,V018,2024-08-27,Delivery exception,High,In Progress,Simulated Vendor 18,Travel,Low,True
+QE00362,V018,2024-01-05,Service issue,High,Open,Simulated Vendor 18,Travel,Low,True
+QE00363,V031,2024-03-16,Delivery exception,Low,Open,Simulated Vendor 31,Travel,Low,True
+QE00364,V040,2026-03-05,Documentation gap,High,Resolved,Simulated Vendor 40,Technology & SaaS,Low,False
+QE00365,V008,2026-03-02,Documentation gap,Low,In Progress,Simulated Vendor 08,Compliance & Legal,Low,True
+QE00366,V034,2025-11-20,Documentation gap,Low,Resolved,Simulated Vendor 34,Facilities,High,False
+QE00367,V009,2025-09-24,Service issue,Low,In Progress,Simulated Vendor 09,Technology & SaaS,High,True
+QE00368,V012,2025-10-26,Quality concern,High,Open,Simulated Vendor 12,Professional Services,Low,True
+QE00369,V008,2024-03-31,Quality concern,Medium,Resolved,Simulated Vendor 08,Compliance & Legal,Low,False
+QE00370,V042,2026-01-20,Delivery exception,Medium,Resolved,Simulated Vendor 42,Compliance & Legal,Low,False
+QE00371,V022,2024-12-20,Invoice discrepancy,Low,Resolved,Simulated Vendor 22,Travel,Medium,False
+QE00372,V004,2024-10-07,Service issue,Low,In Progress,Simulated Vendor 04,Compliance & Legal,Low,True
+QE00373,V017,2026-05-23,Service issue,High,Open,Simulated Vendor 17,Compliance & Legal,Low,True
+QE00374,V043,2026-01-09,Quality concern,Medium,In Progress,Simulated Vendor 43,Office & Equipment,Medium,True
+QE00375,V037,2024-02-19,Service issue,Medium,In Progress,Simulated Vendor 37,Office & Equipment,High,True
+QE00376,V011,2025-06-04,Documentation gap,Low,In Progress,Simulated Vendor 11,Marketing,Medium,True
+QE00377,V007,2025-02-07,Service issue,High,Resolved,Simulated Vendor 07,Marketing,Low,False
+QE00378,V038,2026-04-17,Quality concern,Medium,In Progress,Simulated Vendor 38,Facilities,Low,True
+QE00379,V004,2025-08-09,Documentation gap,Low,Open,Simulated Vendor 04,Compliance & Legal,Low,True
+QE00380,V048,2026-08-24,Invoice discrepancy,Low,Resolved,Simulated Vendor 48,Travel,Medium,False
+QE00381,V048,2026-02-01,Quality concern,Low,In Progress,Simulated Vendor 48,Travel,Medium,True
+QE00382,V049,2024-03-09,Delivery exception,High,Open,Simulated Vendor 49,Facilities,Low,True
+QE00383,V046,2024-01-19,Quality concern,Low,In Progress,Simulated Vendor 46,Professional Services,Medium,True
+QE00384,V025,2025-01-31,Delivery exception,Low,In Progress,Simulated Vendor 25,Office & Equipment,Medium,True
+QE00385,V013,2025-11-03,Delivery exception,Low,Open,Simulated Vendor 13,Professional Services,Low,True
+QE00386,V023,2024-03-20,Delivery exception,High,Resolved,Simulated Vendor 23,Travel,Low,False
+QE00387,V021,2024-04-14,Delivery exception,High,Open,Simulated Vendor 21,Facilities,High,True
+QE00388,V043,2025-02-02,Quality concern,Low,Open,Simulated Vendor 43,Office & Equipment,Medium,True
+QE00389,V034,2025-01-05,Invoice discrepancy,Medium,Open,Simulated Vendor 34,Facilities,High,True
+QE00390,V023,2024-10-03,Service issue,Medium,Resolved,Simulated Vendor 23,Travel,Low,False
+QE00391,V005,2026-03-11,Invoice discrepancy,Low,Open,Simulated Vendor 05,Marketing,Medium,True
+QE00392,V042,2026-01-30,Service issue,High,In Progress,Simulated Vendor 42,Compliance & Legal,Low,True
+QE00393,V045,2025-12-01,Service issue,Low,Open,Simulated Vendor 45,Technology & SaaS,Medium,True
+QE00394,V019,2025-03-11,Quality concern,Medium,Resolved,Simulated Vendor 19,Travel,Medium,False
+QE00395,V025,2025-12-28,Service issue,Low,Resolved,Simulated Vendor 25,Office & Equipment,Medium,False
+QE00396,V021,2024-11-06,Service issue,Low,Resolved,Simulated Vendor 21,Facilities,High,False
+QE00397,V019,2026-02-21,Documentation gap,Medium,Open,Simulated Vendor 19,Travel,Medium,True
+QE00398,V038,2025-06-01,Quality concern,Low,Open,Simulated Vendor 38,Facilities,Low,True
+QE00399,V018,2024-01-27,Invoice discrepancy,Medium,Resolved,Simulated Vendor 18,Travel,Low,False
+QE00400,V013,2024-07-31,Service issue,High,Open,Simulated Vendor 13,Professional Services,Low,True
+QE00401,V017,2025-02-05,Documentation gap,Low,In Progress,Simulated Vendor 17,Compliance & Legal,Low,True
+QE00402,V024,2026-07-10,Invoice discrepancy,Low,Open,Simulated Vendor 24,Compliance & Legal,Medium,True
+QE00403,V041,2026-09-19,Documentation gap,Medium,In Progress,Simulated Vendor 41,Technology & SaaS,Medium,True
+QE00404,V034,2025-04-14,Service issue,Low,Resolved,Simulated Vendor 34,Facilities,High,False
+QE00405,V019,2026-06-30,Service issue,Low,Resolved,Simulated Vendor 19,Travel,Medium,False
+QE00406,V031,2026-07-31,Service issue,Medium,In Progress,Simulated Vendor 31,Travel,Low,True
+QE00407,V021,2024-01-11,Service issue,High,Open,Simulated Vendor 21,Facilities,High,True
+QE00408,V026,2026-07-12,Invoice discrepancy,High,Resolved,Simulated Vendor 26,Professional Services,High,False
+QE00409,V010,2026-02-09,Quality concern,High,In Progress,Simulated Vendor 10,Travel,Medium,True
+QE00410,V026,2025-01-01,Documentation gap,Low,In Progress,Simulated Vendor 26,Professional Services,High,True
+QE00411,V038,2024-12-04,Documentation gap,High,Resolved,Simulated Vendor 38,Facilities,Low,False
+QE00412,V049,2025-01-06,Invoice discrepancy,High,Resolved,Simulated Vendor 49,Facilities,Low,False
+QE00413,V011,2026-05-27,Delivery exception,Medium,Resolved,Simulated Vendor 11,Marketing,Medium,False
+QE00414,V031,2024-09-20,Invoice discrepancy,Low,In Progress,Simulated Vendor 31,Travel,Low,True
+QE00415,V009,2025-01-29,Quality concern,Low,Open,Simulated Vendor 09,Technology & SaaS,High,True
+QE00416,V035,2026-06-08,Documentation gap,High,In Progress,Simulated Vendor 35,Facilities,High,True
+QE00417,V007,2026-05-12,Invoice discrepancy,Low,In Progress,Simulated Vendor 07,Marketing,Low,True
+QE00418,V016,2025-12-08,Delivery exception,High,Resolved,Simulated Vendor 16,Marketing,High,False
+QE00419,V019,2026-10-03,Documentation gap,Medium,In Progress,Simulated Vendor 19,Travel,Medium,True
+QE00420,V020,2024-09-17,Quality concern,High,Open,Simulated Vendor 20,Office & Equipment,Low,True
+QE00421,V030,2025-12-15,Invoice discrepancy,Medium,Open,Simulated Vendor 30,Compliance & Legal,High,True
+QE00422,V014,2025-11-20,Invoice discrepancy,Low,Open,Simulated Vendor 14,Travel,High,True
+QE00423,V008,2024-02-13,Delivery exception,Low,Resolved,Simulated Vendor 08,Compliance & Legal,Low,False
+QE00424,V009,2026-01-20,Invoice discrepancy,Medium,Open,Simulated Vendor 09,Technology & SaaS,High,True
+QE00425,V037,2026-09-23,Invoice discrepancy,Medium,Resolved,Simulated Vendor 37,Office & Equipment,High,False
+QE00426,V042,2025-01-15,Documentation gap,Low,Open,Simulated Vendor 42,Compliance & Legal,Low,True
+QE00427,V031,2025-01-24,Service issue,Medium,In Progress,Simulated Vendor 31,Travel,Low,True
+QE00428,V028,2026-10-23,Documentation gap,Low,Resolved,Simulated Vendor 28,Technology & SaaS,High,False
+QE00429,V018,2025-12-08,Invoice discrepancy,High,In Progress,Simulated Vendor 18,Travel,Low,True
+QE00430,V006,2026-05-03,Invoice discrepancy,Low,Open,Simulated Vendor 06,Compliance & Legal,High,True
+QE00431,V034,2026-05-23,Service issue,High,In Progress,Simulated Vendor 34,Facilities,High,True
+QE00432,V048,2025-03-09,Invoice discrepancy,Medium,Resolved,Simulated Vendor 48,Travel,Medium,False
+QE00433,V022,2024-01-03,Invoice discrepancy,Low,Open,Simulated Vendor 22,Travel,Medium,True
+QE00434,V039,2025-11-06,Invoice discrepancy,Low,Open,Simulated Vendor 39,Marketing,Low,True
+QE00435,V048,2024-10-12,Invoice discrepancy,High,Open,Simulated Vendor 48,Travel,Medium,True
+QE00436,V033,2024-01-15,Service issue,Low,Open,Simulated Vendor 33,Facilities,Low,True
+QE00437,V017,2026-02-13,Service issue,Medium,Resolved,Simulated Vendor 17,Compliance & Legal,Low,False
+QE00438,V008,2025-09-29,Service issue,Medium,Resolved,Simulated Vendor 08,Compliance & Legal,Low,False
+QE00439,V005,2025-09-05,Invoice discrepancy,High,In Progress,Simulated Vendor 05,Marketing,Medium,True
+QE00440,V041,2026-09-15,Quality concern,High,Resolved,Simulated Vendor 41,Technology & SaaS,Medium,False
+QE00441,V020,2024-02-01,Service issue,High,In Progress,Simulated Vendor 20,Office & Equipment,Low,True
+QE00442,V002,2024-08-15,Invoice discrepancy,Medium,In Progress,Simulated Vendor 02,Marketing,Medium,True
+QE00443,V023,2025-07-01,Delivery exception,High,Open,Simulated Vendor 23,Travel,Low,True
+QE00444,V008,2026-07-02,Service issue,High,In Progress,Simulated Vendor 08,Compliance & Legal,Low,True
+QE00445,V041,2024-01-27,Quality concern,Medium,Resolved,Simulated Vendor 41,Technology & SaaS,Medium,False
+QE00446,V033,2025-08-24,Delivery exception,Medium,In Progress,Simulated Vendor 33,Facilities,Low,True
+QE00447,V001,2024-11-07,Documentation gap,Low,Resolved,Simulated Vendor 01,Office & Equipment,Medium,False
+QE00448,V018,2024-03-02,Invoice discrepancy,Medium,Resolved,Simulated Vendor 18,Travel,Low,False
+QE00449,V033,2025-03-30,Invoice discrepancy,High,Open,Simulated Vendor 33,Facilities,Low,True
+QE00450,V041,2026-09-07,Documentation gap,Low,Open,Simulated Vendor 41,Technology & SaaS,Medium,True
+QE00451,V035,2026-03-04,Documentation gap,Low,In Progress,Simulated Vendor 35,Facilities,High,True
+QE00452,V012,2025-01-24,Service issue,High,Open,Simulated Vendor 12,Professional Services,Low,True
+QE00453,V027,2026-06-18,Invoice discrepancy,High,In Progress,Simulated Vendor 27,Compliance & Legal,Medium,True
+QE00454,V036,2024-12-09,Delivery exception,High,Resolved,Simulated Vendor 36,Travel,Low,False
+QE00455,V040,2024-07-22,Invoice discrepancy,High,Resolved,Simulated Vendor 40,Technology & SaaS,Low,False
+QE00456,V017,2026-02-15,Quality concern,Low,In Progress,Simulated Vendor 17,Compliance & Legal,Low,True
+QE00457,V008,2025-03-26,Quality concern,Low,Open,Simulated Vendor 08,Compliance & Legal,Low,True
+QE00458,V026,2025-01-01,Quality concern,Low,Open,Simulated Vendor 26,Professional Services,High,True
+QE00459,V017,2024-03-02,Service issue,Low,In Progress,Simulated Vendor 17,Compliance & Legal,Low,True
+QE00460,V014,2026-04-13,Service issue,Medium,Resolved,Simulated Vendor 14,Travel,High,False
+QE00461,V050,2024-12-21,Documentation gap,Medium,Resolved,Simulated Vendor 50,Professional Services,Medium,False
+QE00462,V019,2024-12-13,Quality concern,High,Resolved,Simulated Vendor 19,Travel,Medium,False
+QE00463,V036,2025-04-23,Service issue,Medium,Open,Simulated Vendor 36,Travel,Low,True
+QE00464,V038,2025-10-08,Invoice discrepancy,High,In Progress,Simulated Vendor 38,Facilities,Low,True
+QE00465,V016,2025-10-03,Service issue,Medium,Resolved,Simulated Vendor 16,Marketing,High,False
+QE00466,V021,2025-09-19,Service issue,Low,Resolved,Simulated Vendor 21,Facilities,High,False
+QE00467,V008,2024-11-25,Delivery exception,Low,Resolved,Simulated Vendor 08,Compliance & Legal,Low,False
+QE00468,V030,2026-08-09,Documentation gap,High,In Progress,Simulated Vendor 30,Compliance & Legal,High,True
+QE00469,V016,2025-06-27,Delivery exception,Low,In Progress,Simulated Vendor 16,Marketing,High,True
+QE00470,V016,2025-07-29,Service issue,Medium,Resolved,Simulated Vendor 16,Marketing,High,False
+QE00471,V002,2026-01-29,Quality concern,High,Open,Simulated Vendor 02,Marketing,Medium,True
+QE00472,V026,2026-06-01,Documentation gap,High,Resolved,Simulated Vendor 26,Professional Services,High,False
+QE00473,V031,2025-04-14,Documentation gap,Medium,Resolved,Simulated Vendor 31,Travel,Low,False
+QE00474,V006,2024-08-23,Documentation gap,Medium,Resolved,Simulated Vendor 06,Compliance & Legal,High,False
+QE00475,V003,2025-09-09,Invoice discrepancy,Low,In Progress,Simulated Vendor 03,Technology & SaaS,High,True
+QE00476,V009,2025-01-17,Documentation gap,Medium,Open,Simulated Vendor 09,Technology & SaaS,High,True
+QE00477,V003,2026-03-12,Quality concern,Medium,In Progress,Simulated Vendor 03,Technology & SaaS,High,True
+QE00478,V036,2025-10-13,Documentation gap,Low,Open,Simulated Vendor 36,Travel,Low,True
+QE00479,V012,2025-10-25,Delivery exception,Low,Resolved,Simulated Vendor 12,Professional Services,Low,False
+QE00480,V021,2026-04-15,Service issue,Medium,In Progress,Simulated Vendor 21,Facilities,High,True
+QE00481,V016,2024-08-24,Invoice discrepancy,Medium,In Progress,Simulated Vendor 16,Marketing,High,True
+QE00482,V012,2026-10-31,Quality concern,Medium,In Progress,Simulated Vendor 12,Professional Services,Low,True
+QE00483,V050,2024-06-18,Invoice discrepancy,High,Open,Simulated Vendor 50,Professional Services,Medium,True
+QE00484,V038,2025-02-06,Documentation gap,Low,Open,Simulated Vendor 38,Facilities,Low,True
+QE00485,V008,2025-12-26,Documentation gap,Low,In Progress,Simulated Vendor 08,Compliance & Legal,Low,True
+QE00486,V047,2025-04-03,Service issue,Medium,Open,Simulated Vendor 47,Office & Equipment,Low,True
+QE00487,V045,2026-09-26,Service issue,Low,Open,Simulated Vendor 45,Technology & SaaS,Medium,True
+QE00488,V003,2026-05-10,Delivery exception,Medium,Open,Simulated Vendor 03,Technology & SaaS,High,True
+QE00489,V035,2025-05-22,Delivery exception,Medium,In Progress,Simulated Vendor 35,Facilities,High,True
+QE00490,V019,2025-10-11,Invoice discrepancy,Medium,In Progress,Simulated Vendor 19,Travel,Medium,True
+QE00491,V013,2026-06-15,Service issue,Medium,In Progress,Simulated Vendor 13,Professional Services,Low,True
+QE00492,V040,2025-05-07,Service issue,Medium,Open,Simulated Vendor 40,Technology & SaaS,Low,True
+QE00493,V033,2025-04-11,Invoice discrepancy,High,Open,Simulated Vendor 33,Facilities,Low,True
+QE00494,V037,2024-12-25,Delivery exception,High,In Progress,Simulated Vendor 37,Office & Equipment,High,True
+QE00495,V034,2026-07-04,Delivery exception,High,Resolved,Simulated Vendor 34,Facilities,High,False
+QE00496,V002,2025-01-08,Invoice discrepancy,Medium,In Progress,Simulated Vendor 02,Marketing,Medium,True
+QE00497,V018,2024-05-27,Delivery exception,Low,Resolved,Simulated Vendor 18,Travel,Low,False
+QE00498,V013,2025-04-14,Documentation gap,Medium,Resolved,Simulated Vendor 13,Professional Services,Low,False
+QE00499,V050,2024-05-20,Invoice discrepancy,High,Resolved,Simulated Vendor 50,Professional Services,Medium,False
+QE00500,V007,2024-04-18,Service issue,Medium,Resolved,Simulated Vendor 07,Marketing,Low,False

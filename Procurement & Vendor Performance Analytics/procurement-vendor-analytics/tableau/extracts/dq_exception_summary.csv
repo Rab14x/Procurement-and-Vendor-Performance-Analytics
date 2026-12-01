@@ -1,0 +1,17 @@
+issue_id,rule,row_count,severity,action
+DQ-001,PO vendor orphan,0,Critical,Pass if 0
+DQ-002,PO line → PO orphan,0,Critical,Pass if 0
+DQ-003,Invoice → PO orphan,0,Critical,Pass if 0
+DQ-004,Payment → invoice orphan,0,Critical,Pass if 0
+DQ-006,line_amount ≠ qty × price,0,Critical,Pass if 0
+DQ-007,po_amount ≠ Σ lines,0,Critical,Pass if 0
+DQ-008,Overpaid invoices,0,Critical,Pass if 0
+DQ-011,Invoices dated after snapshot,111,Warning,Excluded from snapshot KPIs
+DQ-012,Payments dated after snapshot,179,Warning,Not counted as paid
+DQ-013,Pending/Rejected but has approval_date,766,Warning,invoice_status is canonical
+DQ-014,Approved but no approval_date,339,Warning,Excluded from approval-lag only
+DQ-015,PO before vendor onboarding_date,960,Warning,Open — fix generator / relabel
+DQ-017,Invoice on Open PO,547,Warning,AP exception
+DQ-018,PO invoiced above PO value,497,Warning,AP exception
+DQ-019,Approved invoice short-paid,1503,Warning,Residual treated as outstanding
+DQ-020,Cancelled POs,269,Info,Excluded from spend
